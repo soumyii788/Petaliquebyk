@@ -18,6 +18,169 @@ function PetalSVG({ color = '#143bb5', size = 24, opacity = 0.7 }) {
 }
 
 /* ─────────────────────────────────────────────
+   Corner Floral Cluster SVG (handcrafted chenille blooms + leaves)
+───────────────────────────────────────────── */
+function CornerFloralCluster({ className = '' }) {
+  return (
+    <svg
+      viewBox="0 0 120 120"
+      fill="none"
+      className={className}
+      aria-hidden="true"
+    >
+      {/* Curving botanical stems */}
+      <path
+        d="M14 106 C16 68, 22 38, 42 22 C58 10, 84 12, 108 14"
+        stroke="#143bb5"
+        strokeWidth="1.25"
+        strokeOpacity="0.45"
+        strokeLinecap="round"
+      />
+      <path
+        d="M18 86 C26 64, 42 46, 68 32"
+        stroke="#67b5e8"
+        strokeWidth="1.1"
+        strokeOpacity="0.6"
+        strokeLinecap="round"
+      />
+
+      {/* Leaves along stems */}
+      <path d="M22 66 C12 60, 14 48, 24 54 C26 59, 25 63, 22 66 Z" fill="#67b5e8" fillOpacity="0.28" stroke="#143bb5" strokeWidth="0.9" strokeOpacity="0.45" />
+      <path d="M58 18 C64 8, 76 10, 70 20 C65 22, 61 20, 58 18 Z" fill="#67b5e8" fillOpacity="0.28" stroke="#143bb5" strokeWidth="0.9" strokeOpacity="0.45" />
+      <path d="M48 44 C56 38, 66 44, 56 50 C52 49, 50 47, 48 44 Z" fill="#a8d8ea" fillOpacity="0.45" stroke="#143bb5" strokeWidth="0.8" strokeOpacity="0.35" />
+
+      {/* Main corner royal-blue 5-petal bloom */}
+      <g transform="translate(30, 30)">
+        {[0, 72, 144, 216, 288].map((angle) => (
+          <path
+            key={angle}
+            d="M0 0 C-5 -9, -4 -17, 0 -19 C4 -17, 5 -9, 0 0 Z"
+            transform={`rotate(${angle})`}
+            fill="#143bb5"
+            fillOpacity="0.22"
+            stroke="#143bb5"
+            strokeWidth="1.15"
+            strokeOpacity="0.7"
+          />
+        ))}
+        <circle cx="0" cy="0" r="4.2" fill="#67b5e8" fillOpacity="0.85" stroke="#143bb5" strokeWidth="1" />
+        <circle cx="0" cy="0" r="1.6" fill="#ffffff" />
+      </g>
+
+      {/* Secondary baby-blue blossom (top branch) */}
+      <g transform="translate(82, 18) scale(0.68)">
+        {[0, 72, 144, 216, 288].map((angle) => (
+          <path
+            key={angle}
+            d="M0 0 C-5 -9, -4 -16, 0 -18 C4 -16, 5 -9, 0 0 Z"
+            transform={`rotate(${angle})`}
+            fill="#67b5e8"
+            fillOpacity="0.35"
+            stroke="#143bb5"
+            strokeWidth="1.1"
+            strokeOpacity="0.6"
+          />
+        ))}
+        <circle cx="0" cy="0" r="3.5" fill="#143bb5" fillOpacity="0.7" />
+      </g>
+
+      {/* Secondary baby-blue blossom (left branch) */}
+      <g transform="translate(18, 82) scale(0.62)">
+        {[0, 72, 144, 216, 288].map((angle) => (
+          <path
+            key={angle}
+            d="M0 0 C-5 -9, -4 -16, 0 -18 C4 -16, 5 -9, 0 0 Z"
+            transform={`rotate(${angle})`}
+            fill="#a8d8ea"
+            fillOpacity="0.5"
+            stroke="#143bb5"
+            strokeWidth="1.1"
+            strokeOpacity="0.55"
+          />
+        ))}
+        <circle cx="0" cy="0" r="3.5" fill="#143bb5" fillOpacity="0.65" />
+      </g>
+
+      {/* Delicate pearl dots & tiny buds */}
+      <circle cx="102" cy="14" r="2.2" fill="#67b5e8" fillOpacity="0.75" />
+      <circle cx="14" cy="102" r="2.2" fill="#67b5e8" fillOpacity="0.75" />
+      <circle cx="64" cy="34" r="2" fill="#143bb5" fillOpacity="0.55" />
+    </svg>
+  );
+}
+
+/* ─────────────────────────────────────────────
+   Top/Side Center Floral Vine Crest SVG
+───────────────────────────────────────────── */
+function FloralCrestSVG({ className = '' }) {
+  return (
+    <svg viewBox="0 0 180 32" fill="none" className={className} aria-hidden="true">
+      <path d="M10 16 C35 16, 52 10, 74 16" stroke="#143bb5" strokeWidth="1.1" strokeOpacity="0.4" strokeLinecap="round" />
+      <path d="M170 16 C145 16, 128 10, 106 16" stroke="#143bb5" strokeWidth="1.1" strokeOpacity="0.4" strokeLinecap="round" />
+      <path d="M50 13 C46 7, 55 7, 54 13 Z" fill="#67b5e8" fillOpacity="0.35" stroke="#143bb5" strokeWidth="0.9" strokeOpacity="0.45" />
+      <path d="M130 13 C134 7, 125 7, 126 13 Z" fill="#67b5e8" fillOpacity="0.35" stroke="#143bb5" strokeWidth="0.9" strokeOpacity="0.45" />
+      <g transform="translate(90, 16) scale(0.55)">
+        {[0, 60, 120, 180, 240, 300].map((angle) => (
+          <path
+            key={angle}
+            d="M0 0 C-5 -9, -4 -16, 0 -18 C4 -16, 5 -9, 0 0 Z"
+            transform={`rotate(${angle})`}
+            fill="#143bb5"
+            fillOpacity="0.22"
+            stroke="#143bb5"
+            strokeWidth="1.2"
+            strokeOpacity="0.7"
+          />
+        ))}
+        <circle cx="0" cy="0" r="4" fill="#67b5e8" stroke="#143bb5" strokeWidth="1" />
+      </g>
+      <circle cx="28" cy="16" r="1.8" fill="#67b5e8" fillOpacity="0.7" />
+      <circle cx="152" cy="16" r="1.8" fill="#67b5e8" fillOpacity="0.7" />
+    </svg>
+  );
+}
+
+/* ─────────────────────────────────────────────
+   Hero Section Floral Frame Border
+───────────────────────────────────────────── */
+function HeroFloralBorder() {
+  return (
+    <div
+      className="absolute inset-x-3 sm:inset-x-6 lg:inset-x-8 top-20 sm:top-24 bottom-4 sm:bottom-6 pointer-events-none z-10"
+      aria-hidden="true"
+    >
+      {/* Outer hairline border */}
+      <div
+        className="w-full h-full rounded-[24px] sm:rounded-[32px]"
+        style={{
+          border: '1px solid rgba(20, 59, 181, 0.16)',
+          boxShadow: 'inset 0 0 40px rgba(103, 181, 232, 0.08)',
+        }}
+      />
+
+      {/* Inner offset hairline border */}
+      <div
+        className="absolute inset-[5px] sm:inset-[7px] rounded-[20px] sm:rounded-[27px]"
+        style={{
+          border: '1px dashed rgba(103, 181, 232, 0.35)',
+        }}
+      />
+
+      {/* Top-center floral crest */}
+      <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3 bg-[#e6effd]/85 backdrop-blur-xs rounded-full">
+        <FloralCrestSVG className="w-32 sm:w-44 h-6" />
+      </div>
+
+      {/* Four botanical corner flower clusters */}
+      <CornerFloralCluster className="absolute -top-2 -left-2 w-16 h-16 sm:w-24 sm:h-24 lg:w-28 lg:h-28" />
+      <CornerFloralCluster className="absolute -top-2 -right-2 w-16 h-16 sm:w-24 sm:h-24 lg:w-28 lg:h-28 -scale-x-100" />
+      <CornerFloralCluster className="absolute -bottom-2 -left-2 w-16 h-16 sm:w-24 sm:h-24 lg:w-28 lg:h-28 -scale-y-100" />
+      <CornerFloralCluster className="absolute -bottom-2 -right-2 w-16 h-16 sm:w-24 sm:h-24 lg:w-28 lg:h-28 -scale-x-100 -scale-y-100" />
+    </div>
+  );
+}
+
+/* ─────────────────────────────────────────────
    Floating ambient petals (CSS animation)
 ───────────────────────────────────────────── */
 const AMBIENT_PETALS = [
@@ -118,8 +281,11 @@ export default function BouquetHero() {
       {/* Floating petals (ambient) */}
       <FloatingPetals />
 
+      {/* Hero section floral frame border */}
+      <HeroFloralBorder />
+
       {/* ── Grid layout ── */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div className="relative z-10 max-w-7xl mx-auto px-7 sm:px-12 lg:px-16 pt-28 pb-20 w-full grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
         {/* ── LEFT: Text column ── */}
         <div className="order-2 lg:order-1">
@@ -224,29 +390,39 @@ export default function BouquetHero() {
 
         {/* ── RIGHT: Bouquet photo column ── */}
         <div className="order-1 lg:order-2 relative flex justify-center items-center">
-          {/* Decorative ring behind image */}
+          {/* Decorative floral halo ring behind image */}
           <div
             aria-hidden="true"
             className="absolute rounded-full"
             style={{
-              width: '90%',
-              height: '90%',
-              border: '1.5px solid rgba(103,181,232,0.3)',
-              top: '5%',
-              left: '5%',
+              width: '92%',
+              height: '92%',
+              border: '1.5px solid rgba(20,59,181,0.2)',
+              top: '4%',
+              left: '4%',
               borderRadius: '40% 60% 55% 45% / 50% 45% 55% 50%',
               animation: 'organicRotate 18s linear infinite',
             }}
-          />
+          >
+            {/* Tiny blossom nodes orbiting the floral ring */}
+            <span
+              className="absolute -top-2 left-1/2 -translate-x-1/2 w-3.5 h-3.5 rounded-full"
+              style={{ background: '#67b5e8', boxShadow: '0 0 0 3px rgba(255,255,255,0.9), 0 0 0 4.5px rgba(20,59,181,0.25)' }}
+            />
+            <span
+              className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full"
+              style={{ background: '#143bb5', boxShadow: '0 0 0 3px rgba(255,255,255,0.9)' }}
+            />
+          </div>
           <div
             aria-hidden="true"
             className="absolute rounded-full"
             style={{
-              width: '80%',
-              height: '80%',
-              border: '1px solid rgba(20,59,181,0.12)',
-              top: '10%',
-              left: '10%',
+              width: '82%',
+              height: '82%',
+              border: '1px dashed rgba(103,181,232,0.45)',
+              top: '9%',
+              left: '9%',
               borderRadius: '55% 45% 40% 60% / 45% 55% 50% 50%',
               animation: 'organicRotate 24s linear infinite reverse',
             }}
@@ -283,6 +459,9 @@ export default function BouquetHero() {
                 width: '100%',
                 height: 'auto',
                 borderRadius: '30% 70% 65% 35% / 40% 45% 55% 60%',
+                border: '3px solid rgba(255, 255, 255, 0.85)',
+                outline: '1.5px solid rgba(20, 59, 181, 0.22)',
+                outlineOffset: '6px',
                 boxShadow: '0 32px 80px -12px rgba(20,59,181,0.25), 0 16px 40px -8px rgba(103,181,232,0.2)',
                 transformOrigin: 'center center',
                 transform: 'perspective(800px) rotateY(-4deg)',

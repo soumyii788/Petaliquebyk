@@ -578,7 +578,7 @@ function SignaturePieceSection() {
                 <div>
                   <p className="font-sans text-[10px] tracking-widest uppercase text-cocoa/40 mb-1">Bouquet Price</p>
                   <div className="flex items-baseline gap-2">
-                    <span className="font-serif text-3xl font-bold" style={{ color: '#143bb5' }}>₹{blueBouquet.price?.toLocaleString('en-IN') || '1,150'}</span>
+                    <span className="font-serif text-3xl font-semibold" style={{ color: '#143bb5' }}>₹{blueBouquet.price?.toLocaleString('en-IN') || '1,150'}</span>
                     {blueBouquet.originalPrice && (
                       <span className="font-sans text-base text-cocoa/35 line-through">₹{blueBouquet.originalPrice.toLocaleString('en-IN')}</span>
                     )}
@@ -589,7 +589,7 @@ function SignaturePieceSection() {
                 <div>
                   <p className="font-sans text-[10px] tracking-widest uppercase text-cocoa/40 mb-1">Single Bloom</p>
                   <div className="flex items-baseline gap-2">
-                    <span className="font-serif text-2xl font-bold" style={{ color: '#67b5e8' }}>₹199</span>
+                    <span className="font-serif text-2xl font-semibold" style={{ color: '#67b5e8' }}>₹199</span>
                   </div>
                   <p className="font-sans text-[10px] text-cocoa/40 mt-0.5">Individual flower</p>
                 </div>

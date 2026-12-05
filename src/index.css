@@ -8,11 +8,19 @@
   }
 
   body {
-    @apply bg-cream font-sans text-cocoa antialiased;
+    @apply bg-cream font-sans text-cocoa antialiased font-normal;
+    line-height: 1.6;
+    font-size-adjust: from-font;
   }
 
   h1, h2, h3, h4 {
-    @apply font-serif;
+    @apply font-serif font-normal tracking-normal;
+    font-variation-settings: 'SOFT' 100, 'WONK' 0;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 }
 
@@ -34,11 +42,11 @@
   }
 
   .section-heading {
-    @apply font-serif text-3xl sm:text-4xl md:text-5xl text-cocoa leading-[1.15] tracking-tight;
+    @apply font-serif font-normal text-3xl sm:text-4xl md:text-5xl text-cocoa leading-[1.2] tracking-normal;
   }
 
   .section-subheading {
-    @apply font-sans text-dusty text-xs sm:text-sm tracking-[0.2em] uppercase font-medium;
+    @apply font-sans text-dusty text-xs sm:text-sm tracking-[0.16em] uppercase font-medium;
   }
 
   .product-card {
@@ -47,6 +55,10 @@
 }
 
 @layer utilities {
+  .font-serif {
+    font-variation-settings: 'SOFT' 100, 'WONK' 0;
+  }
+
   .text-shadow {
     text-shadow: 0 2px 4px rgba(0,0,0,0.1);
   }

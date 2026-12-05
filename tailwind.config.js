@@ -14,8 +14,8 @@ export default {
         cocoa: '#58443D',
       },
       fontFamily: {
-        serif: ['Cormorant Garamond', 'Playfair Display', 'Georgia', 'serif'],
-        sans: ['Poppins', 'DM Sans', 'system-ui', 'sans-serif'],
+        serif: ['Fraunces', 'Cormorant Garamond', 'Georgia', 'serif'],
+        sans: ['Nunito', 'Poppins', 'system-ui', 'sans-serif'],
       },
       transitionDuration: {
         '400': '400ms',

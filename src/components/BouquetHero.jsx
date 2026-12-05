@@ -303,7 +303,7 @@ export default function BouquetHero() {
 
           {/* Headline */}
           <h1
-            className="font-serif leading-[1.05] mb-6 text-cocoa"
+            className="font-serif font-light leading-[1.08] mb-6 text-cocoa"
             style={{
               fontSize: 'clamp(2.4rem, 5vw, 4.2rem)',
               animation: 'fadeInUp 0.8s 0.15s ease both',
@@ -330,11 +330,11 @@ export default function BouquetHero() {
             style={{ animation: 'fadeInUp 0.8s 0.4s ease both' }}
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border text-sm font-sans" style={{ borderColor: '#143bb5', background: '#EEF4FF' }}>
-              <span className="font-serif text-base font-bold" style={{ color: '#143bb5' }}>₹150</span>
+              <span className="font-serif text-base font-semibold" style={{ color: '#143bb5' }}>₹150</span>
               <span className="text-cocoa/60 text-xs">/ bloom (bouquet)</span>
             </div>
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border text-sm font-sans" style={{ borderColor: '#67b5e8', background: '#f0f9ff' }}>
-              <span className="font-serif text-base font-bold" style={{ color: '#67b5e8' }}>₹199</span>
+              <span className="font-serif text-base font-semibold" style={{ color: '#67b5e8' }}>₹199</span>
               <span className="text-cocoa/60 text-xs">/ single bloom</span>
             </div>
           </div>

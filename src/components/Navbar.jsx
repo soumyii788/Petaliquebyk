@@ -49,7 +49,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
             <Link to="/" className="flex flex-col items-start group">
-              <span className="font-serif text-2xl lg:text-3xl font-semibold tracking-wide text-cocoa group-hover:text-dusty transition-colors duration-300">
+              <span className="font-serif text-2xl lg:text-3xl font-medium tracking-wide text-cocoa group-hover:text-dusty transition-colors duration-300">
                 PETALIQUE
               </span>
               <span className="font-sans text-[9px] tracking-[0.3em] uppercase text-dusty -mt-1">

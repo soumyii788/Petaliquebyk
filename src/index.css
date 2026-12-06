@@ -103,19 +103,43 @@ img {
   100% { transform: translateY(4px) rotate(-5deg); }
 }
 
-@keyframes organicRotate {
-  from { transform: rotate(0deg); }
-  to   { transform: rotate(360deg); }
-}
-
 @keyframes bouquetEntrance {
   from {
     opacity: 0;
-    transform: translateY(60px) perspective(800px) rotateY(-4deg) scale(0.94);
+    transform: translateY(40px) scale(0.94);
   }
   to {
     opacity: 1;
-    transform: translateY(0px) perspective(800px) rotateY(-4deg) scale(1);
+    transform: translateY(0px) scale(1);
+  }
+}
+
+.bouquet-sticker {
+  transform: rotate(-2deg);
+  filter:
+    drop-shadow(0 2px 4px rgba(15, 23, 42, 0.14))
+    drop-shadow(0 14px 24px rgba(20, 59, 181, 0.22))
+    drop-shadow(0 28px 44px rgba(20, 59, 181, 0.12));
+  transition:
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, filter;
+}
+
+.bouquet-sticker:hover {
+  transform: rotate(0deg) translateY(-8px) scale(1.025);
+  filter:
+    drop-shadow(0 4px 8px rgba(15, 23, 42, 0.16))
+    drop-shadow(0 22px 34px rgba(20, 59, 181, 0.28))
+    drop-shadow(0 36px 56px rgba(20, 59, 181, 0.16));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bouquet-sticker {
+    transition: none;
+  }
+  .bouquet-sticker:hover {
+    transform: rotate(-2deg);
   }
 }
 

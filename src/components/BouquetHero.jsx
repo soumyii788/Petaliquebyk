@@ -241,7 +241,7 @@ export default function BouquetHero() {
           const progress = Math.max(0, Math.min(1, -rect.top / rect.height));
           const translateY = progress * -60;   // moves up 60px as you scroll
           const scale = 1 + progress * 0.04;   // subtle zoom
-          imgRef.current.style.transform = `translateY(${translateY}px) scale(${scale}) perspective(800px) rotateY(-4deg)`;
+          imgRef.current.style.transform = `translateY(${translateY}px) scale(${scale})`;
           ticking = false;
         });
         ticking = true;
@@ -388,98 +388,34 @@ export default function BouquetHero() {
           </div>
         </div>
 
-        {/* ── RIGHT: Bouquet photo column ── */}
-        <div className="order-1 lg:order-2 relative flex justify-center items-center">
-          {/* Decorative floral halo ring behind image */}
-          <div
-            aria-hidden="true"
-            className="absolute rounded-full"
-            style={{
-              width: '92%',
-              height: '92%',
-              border: '1.5px solid rgba(20,59,181,0.2)',
-              top: '4%',
-              left: '4%',
-              borderRadius: '40% 60% 55% 45% / 50% 45% 55% 50%',
-              animation: 'organicRotate 18s linear infinite',
-            }}
-          >
-            {/* Tiny blossom nodes orbiting the floral ring */}
-            <span
-              className="absolute -top-2 left-1/2 -translate-x-1/2 w-3.5 h-3.5 rounded-full"
-              style={{ background: '#67b5e8', boxShadow: '0 0 0 3px rgba(255,255,255,0.9), 0 0 0 4.5px rgba(20,59,181,0.25)' }}
-            />
-            <span
-              className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full"
-              style={{ background: '#143bb5', boxShadow: '0 0 0 3px rgba(255,255,255,0.9)' }}
-            />
-          </div>
-          <div
-            aria-hidden="true"
-            className="absolute rounded-full"
-            style={{
-              width: '82%',
-              height: '82%',
-              border: '1px dashed rgba(103,181,232,0.45)',
-              top: '9%',
-              left: '9%',
-              borderRadius: '55% 45% 40% 60% / 45% 55% 50% 50%',
-              animation: 'organicRotate 24s linear infinite reverse',
-            }}
-          />
-
-          {/* The actual bouquet photo */}
+        {/* ── RIGHT: Bouquet photo column (die-cut sticker) ── */}
+        <div className="order-1 lg:order-2 relative flex justify-center items-center py-4">
+          {/* The actual bouquet die-cut sticker */}
           <div
             className="relative z-10"
             style={{
-              maxWidth: 480,
+              maxWidth: 500,
               width: '100%',
               animation: loaded ? 'bouquetEntrance 1.1s cubic-bezier(0.16, 1, 0.3, 1) both' : 'none',
             }}
           >
-            {/* Soft shadow / depth ring */}
-            <div
-              aria-hidden="true"
-              style={{
-                position: 'absolute',
-                inset: '-12px',
-                borderRadius: '30% 70% 65% 35% / 40% 45% 55% 60%',
-                background: 'radial-gradient(ellipse, rgba(20,59,181,0.12) 0%, transparent 70%)',
-                filter: 'blur(16px)',
-                zIndex: 0,
-              }}
-            />
-
-            <img
-              ref={imgRef}
-              src="/photos/blue-bouquet-hero.jpg"
-              alt="Royal blue and baby-blue handmade chenille flower bouquet — Petalique signature piece"
-              onLoad={() => setLoaded(true)}
-              style={{
-                width: '100%',
-                height: 'auto',
-                borderRadius: '30% 70% 65% 35% / 40% 45% 55% 60%',
-                border: '3px solid rgba(255, 255, 255, 0.85)',
-                outline: '1.5px solid rgba(20, 59, 181, 0.22)',
-                outlineOffset: '6px',
-                boxShadow: '0 32px 80px -12px rgba(20,59,181,0.25), 0 16px 40px -8px rgba(103,181,232,0.2)',
-                transformOrigin: 'center center',
-                transform: 'perspective(800px) rotateY(-4deg)',
-                transition: 'box-shadow 0.4s ease',
-                display: 'block',
-                position: 'relative',
-                zIndex: 1,
-                objectFit: 'cover',
-              }}
-              loading="eager"
-            />
+            <div ref={imgRef} style={{ transformOrigin: 'center center' }}>
+              <img
+                src="/photos/blue-bouquet-sticker.png"
+                alt="Royal blue and baby-blue handmade chenille flower bouquet — Petalique signature piece"
+                onLoad={() => setLoaded(true)}
+                className="bouquet-sticker w-full h-auto block select-none"
+                draggable="false"
+                loading="eager"
+              />
+            </div>
 
             {/* Price badge floating on image */}
             <div
               className="absolute font-sans"
               style={{
-                top: '12%',
-                right: '-18px',
+                top: '4%',
+                right: '-6px',
                 background: '#143bb5',
                 color: 'white',
                 borderRadius: '50%',
@@ -503,8 +439,8 @@ export default function BouquetHero() {
             <div
               className="absolute font-sans"
               style={{
-                bottom: '15%',
-                left: '-22px',
+                bottom: '10%',
+                left: '-8px',
                 background: 'white',
                 color: '#143bb5',
                 borderRadius: 32,

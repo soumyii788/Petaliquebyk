@@ -389,12 +389,12 @@ export default function BouquetHero() {
         </div>
 
         {/* ── RIGHT: Bouquet photo column (die-cut sticker) ── */}
-        <div className="order-1 lg:order-2 relative flex justify-center items-center py-4">
+        <div className="order-1 lg:order-2 relative flex justify-center items-center">
           {/* The actual bouquet die-cut sticker */}
           <div
             className="relative z-10"
             style={{
-              maxWidth: 500,
+              maxWidth: 540,
               width: '100%',
               animation: loaded ? 'bouquetEntrance 1.1s cubic-bezier(0.16, 1, 0.3, 1) both' : 'none',
             }}
@@ -414,8 +414,8 @@ export default function BouquetHero() {
             <div
               className="absolute font-sans"
               style={{
-                top: '4%',
-                right: '-6px',
+                top: '5%',
+                right: '0px',
                 background: '#143bb5',
                 color: 'white',
                 borderRadius: '50%',
@@ -439,8 +439,8 @@ export default function BouquetHero() {
             <div
               className="absolute font-sans"
               style={{
-                bottom: '10%',
-                left: '-8px',
+                bottom: '16%',
+                left: '-4px',
                 background: 'white',
                 color: '#143bb5',
                 borderRadius: 32,

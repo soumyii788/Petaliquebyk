@@ -346,6 +346,27 @@ export const TESTIMONIALS = [
   },
 ];
 
+export const INSTAGRAM_REELS = [
+  {
+    id: 'Db-zUDSRS8O',
+    url: 'https://www.instagram.com/reel/Db-zUDSRS8O/',
+    embedUrl: 'https://www.instagram.com/reel/Db-zUDSRS8O/embed/',
+    title: 'Petalique Instagram Reel 1',
+  },
+  {
+    id: 'DeWiOV3zzdY',
+    url: 'https://www.instagram.com/reel/DeWiOV3zzdY/',
+    embedUrl: 'https://www.instagram.com/reel/DeWiOV3zzdY/embed/',
+    title: 'Petalique Instagram Reel 2',
+  },
+  {
+    id: 'DfR0XvqTddV',
+    url: 'https://www.instagram.com/reel/DfR0XvqTddV/',
+    embedUrl: 'https://www.instagram.com/reel/DfR0XvqTddV/embed/',
+    title: 'Petalique Instagram Reel 3',
+  },
+];
+
 export const INSTAGRAM_POSTS = [
   { id: 1, image: '/photos/pink-lily-tulips-outdoor-kraft.jpg', alt: 'Pink lilies and blush tulips outdoor bouquet in kraft wrap' },
   { id: 2, image: '/photos/sunflower-daisy-kraft-handheld.jpg', alt: 'Two golden sunflowers and white daisies in kraft paper' },

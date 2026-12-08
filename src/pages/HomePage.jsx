@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Instagram, Sparkles, Heart, Package, Star, ShoppingBag } from 'lucide-react';
+import { ArrowRight, Instagram, Sparkles, Heart, Package, Star, ShoppingBag, ExternalLink, Film } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
 import {
   BirthdayLogo,
@@ -15,6 +15,7 @@ import {
   COLLECTION_CATEGORIES,
   OCCASION_CARDS,
   TESTIMONIALS,
+  INSTAGRAM_REELS,
   INSTAGRAM_POSTS,
   PROCESS_IMAGES,
   HERO_IMAGE,
@@ -347,6 +348,46 @@ function InstagramSection() {
             </a>
           </div>
         </ScrollReveal>
+        {/* Client Instagram Reels */}
+        <div className="mb-14">
+          <div className="flex items-center justify-center gap-2 mb-6">
+            <Film size={15} className="text-dusty" />
+            <span className="font-sans text-xs tracking-[0.16em] uppercase text-cocoa/60 font-medium">
+              Watch Our Reels
+            </span>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
+            {INSTAGRAM_REELS.map((reel, i) => (
+              <ScrollReveal key={reel.id} delay={i * 80} distance={18}>
+                <div className="bg-white rounded-2xl overflow-hidden border border-dusty/15 shadow-[0_6px_24px_-6px_rgba(88,68,61,0.08)] hover:shadow-[0_14px_34px_-8px_rgba(88,68,61,0.14)] transition-shadow duration-300 flex flex-col max-w-[380px] w-full mx-auto">
+                  <div className="relative w-full bg-cream/60" style={{ aspectRatio: '9 / 14', minHeight: 480 }}>
+                    <iframe
+                      src={reel.embedUrl}
+                      title={reel.title}
+                      loading="lazy"
+                      className="absolute inset-0 w-full h-full border-0"
+                      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                      allowFullScreen
+                    />
+                  </div>
+                  <a
+                    href={reel.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between px-4 py-3 text-xs font-sans font-medium text-cocoa/75 hover:text-dusty border-t border-dusty/10 transition-colors"
+                  >
+                    <span className="flex items-center gap-1.5">
+                      <Instagram size={13} className="text-dusty" />
+                      Watch Reel on Instagram
+                    </span>
+                    <ExternalLink size={13} />
+                  </a>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+
         <div className="grid grid-cols-3 lg:grid-cols-6 gap-2 lg:gap-3">
           {INSTAGRAM_POSTS.map((post, i) => (
             <ScrollReveal key={post.id} delay={i * 50} distance={16}>

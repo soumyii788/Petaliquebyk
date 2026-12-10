@@ -351,19 +351,19 @@ export const INSTAGRAM_REELS = [
     id: 'Db-zUDSRS8O',
     url: 'https://www.instagram.com/reel/Db-zUDSRS8O/',
     embedUrl: 'https://www.instagram.com/reel/Db-zUDSRS8O/embed/',
-    title: 'Petalique Instagram Reel 1',
+    title: 'Khushi Joshi (@petalique.by.k) — Handcrafted Bouquet Reel 1',
   },
   {
     id: 'DeWiOV3zzdY',
     url: 'https://www.instagram.com/reel/DeWiOV3zzdY/',
     embedUrl: 'https://www.instagram.com/reel/DeWiOV3zzdY/embed/',
-    title: 'Petalique Instagram Reel 2',
+    title: 'Khushi Joshi (@petalique.by.k) — Handcrafted Bouquet Reel 2',
   },
   {
     id: 'DfR0XvqTddV',
     url: 'https://www.instagram.com/reel/DfR0XvqTddV/',
     embedUrl: 'https://www.instagram.com/reel/DfR0XvqTddV/embed/',
-    title: 'Petalique Instagram Reel 3',
+    title: 'Khushi Joshi (@petalique.by.k) — Handcrafted Bouquet Reel 3',
   },
 ];
 

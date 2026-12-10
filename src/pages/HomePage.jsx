@@ -332,9 +332,12 @@ function InstagramSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal direction="up" distance={20}>
           <div className="text-center mb-10">
-            <p className="section-subheading mb-3">Find Us On</p>
+            <p className="section-subheading mb-3">Find Khushi Joshi On</p>
             <h2 className="section-heading">@petalique.by.k</h2>
-            <p className="font-sans text-sm text-cocoa/60 mt-4">
+            <p className="font-serif italic text-base text-dusty mt-2">
+              Created by Founder Khushi Joshi
+            </p>
+            <p className="font-sans text-sm text-cocoa/60 mt-3">
               Behind the scenes, new drops and happy customers ✨
             </p>
             <a
@@ -344,7 +347,7 @@ function InstagramSection() {
               className="inline-flex items-center gap-2 mt-5 btn-outline"
             >
               <Instagram size={15} />
-              Follow on Instagram
+              Follow Khushi on Instagram
             </a>
           </div>
         </ScrollReveal>
@@ -353,7 +356,7 @@ function InstagramSection() {
           <div className="flex items-center justify-center gap-2 mb-6">
             <Film size={15} className="text-dusty" />
             <span className="font-sans text-xs tracking-[0.16em] uppercase text-cocoa/60 font-medium">
-              Watch Our Reels
+              Watch Khushi Joshi&apos;s Reels
             </span>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
@@ -378,7 +381,7 @@ function InstagramSection() {
                   >
                     <span className="flex items-center gap-1.5">
                       <Instagram size={13} className="text-dusty" />
-                      Watch Reel on Instagram
+                      @petalique.by.k · Khushi Joshi
                     </span>
                     <ExternalLink size={13} />
                   </a>

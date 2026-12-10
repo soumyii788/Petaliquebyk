@@ -109,7 +109,7 @@ export default function ContactPage() {
                 <Instagram size={20} />
                 <div>
                   <p className="font-sans text-sm font-semibold">DM on Instagram</p>
-                  <p className="font-sans text-xs opacity-80">@petalique.by.k</p>
+                  <p className="font-sans text-xs opacity-80">@petalique.by.k · Khushi Joshi</p>
                 </div>
               </a>
             </div>

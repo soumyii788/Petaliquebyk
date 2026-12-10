@@ -21,7 +21,7 @@ export default function Footer() {
               Flowers That Stay, Memories That Bloom.
             </p>
             <p className="font-sans text-xs text-cream/50 leading-relaxed">
-              Handcrafted floral gifts made with love in Jaipur.
+              Handcrafted floral gifts by Khushi Joshi in Jaipur.
             </p>
             <a
               href={INSTAGRAM_URL}
@@ -30,7 +30,7 @@ export default function Footer() {
               className="inline-flex items-center gap-2 mt-5 text-dusty hover:text-cream transition-colors duration-300 font-sans text-sm group"
             >
               <Instagram size={16} className="group-hover:scale-110 transition-transform" />
-              <span>@petalique.by.k</span>
+              <span>@petalique.by.k · Khushi Joshi</span>
             </a>
           </div>
 
